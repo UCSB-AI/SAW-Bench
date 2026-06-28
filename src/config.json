@@ -1,0 +1,58 @@
+{
+    "models": {
+        "gemini": [
+            "gemini-2.5-flash",
+            "gemini-2.5-pro",
+            "gemini-3-pro-preview",
+            "gemini-3-flash-preview",
+            "gemini-3.1-pro-preview"
+        ],
+        "gpt": [
+            "gpt-5.2-2025-12-11",
+            "gpt-5-mini-2025-08-07"
+        ],
+        "socratic": [
+            "socratic"
+        ],
+        "blind": [
+            "blind"
+        ],
+        "qwen_235b": [
+            "qwen-235b"
+        ],
+        "qwen_api": [
+            "qwen3-vl-32b-thinking",
+            "qwen3-vl-30b-a3b-thinking",
+            "qwen3-vl-8b-thinking",
+            "qwen-vl-max-2025-04-08",
+            "qwen-vl-plus-2025-08-15",
+            "qwen2.5-vl-72b-instruct",
+            "qwen2.5-vl-32b-instruct",
+            "qwen2.5-vl-7b-instruct",
+            "qwen2.5-vl-3b-instruct"
+        ],
+        "llava_next": [
+            "LLaVA-NeXT-Video-32B-Qwen",
+            "llava-onevision-qwen2-72b-ov",
+            "llava-onevision-qwen2-7b-ov"
+        ],
+        "qwen": [
+            "Qwen3-VL-30B-A3B-Thinking",
+            "Qwen3-VL-8B-Thinking",
+            "Qwen3-VL-32B-Thinking",
+            "Qwen2.5-VL-32B-Instruct",
+            "Qwen2.5-VL-72B-Instruct",
+            "Qwen2.5-VL-72B-Instruct-AWQ"
+        ]
+    },
+    "reasoning_types": [
+        "localization",
+        "direction",
+        "revplan",
+        "shape",
+        "affordance",
+        "memory"
+    ],
+    "default_total_frames": 32,
+    "default_fps": 2
+}

@@ -1,0 +1,29 @@
+[project]
+name = "saw-bench"
+version = "0.1.0"
+description = "SAW-Bench: evaluating egocentric, observer-centric situated awareness in multimodal foundation models."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "datasets>=4.5.0",
+    "huggingface-hub>=0.34.0",
+    "google-genai>=1.47.0",
+    "google-generativeai>=0.8.6",
+    "openai>=2.21.0",
+    "opencv-python>=4.13.0.92",
+    "pillow>=11.3.0",
+    "python-dotenv>=1.2.1",
+    "tqdm>=4.67.3",
+    "numpy>=1.24",
+    "pandas>=2.0",
+]
+
+# Optional dependencies for running local open-source models (Qwen, LLaVA, InternVL,
+# VideoLLaVA). These pull in torch/transformers and are NOT needed to evaluate the
+# hosted-API models (Gemini, GPT, Claude, Qwen-API) or the blind/socratic baselines.
+[project.optional-dependencies]
+local = [
+    "torch",
+    "transformers",
+    "accelerate",
+]
