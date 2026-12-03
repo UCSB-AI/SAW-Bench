@@ -3,7 +3,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2602.16682-b31b1b.svg)](http://arxiv.org/abs/2602.16682)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ucsbai%2FSAW--Bench-yellow)](https://huggingface.co/datasets/ucsbai/SAW-Bench)
 [![Website](https://img.shields.io/badge/Project-Page-blue)](https://sawbench.github.io/)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **SAW-Bench** (**S**ituated **A**wareness in the Real **W**orld) is a benchmark for
 evaluating *observer-centric* situated awareness in multimodal foundation models
@@ -186,20 +186,22 @@ included. A face/identity-blurred variant of the videos was produced during the
 study. Even so, faces, license plates, or other identifying details may remain
 partially visible in some frames.
 
-**Permitted use.** The dataset is released **for non-commercial academic research
-only**, under [CC BY-NC 4.0](LICENSE).
+**Permitted use.** The dataset is released under [CC BY 4.0](LICENSE), which
+permits sharing and adaptation, **including for commercial purposes**, with
+appropriate attribution, a link to the license, and an indication of changes.
 
-**Prohibited use.** You may **not**:
+**Responsible-use requests.** We ask users not to:
 - attempt to identify, re-identify, locate, or contact any individual appearing in
   the videos;
 - use the data to train or evaluate face-recognition, biometric, surveillance, or
-  person-tracking systems;
-- use the data for any commercial purpose.
+  person-tracking systems.
+
+These requests are responsible-use guidance, not additional license conditions.
+CC BY 4.0 does not grant rights to individuals' privacy or publicity; applicable
+laws and third-party rights still apply.
 
 **Removal requests.** If you appear in a video, or are a rights holder, and would
 like a clip removed, contact **chuhan_li@ucsb.edu** and we will promptly remove it.
-
-By downloading the data you agree to these terms.
 
 ## Citation
 
@@ -216,4 +218,5 @@ By downloading the data you agree to these terms.
 
 ## License
 
-Code and data are released under [CC BY-NC 4.0](LICENSE).
+Code and data are released under [CC BY 4.0](LICENSE), permitting commercial use
+with attribution.

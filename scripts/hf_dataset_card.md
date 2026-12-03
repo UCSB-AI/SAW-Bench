@@ -1,5 +1,5 @@
 ---
-license: cc-by-nc-4.0
+license: cc-by-4.0
 pretty_name: SAW-Bench
 language:
 - en
@@ -136,16 +136,22 @@ deliberately targeted, tracked, or directed.
 variant of the videos was produced during the study. Even so, faces, license
 plates, or other identifying details may remain partially visible in some frames.
 
-**Permitted use.** Non-commercial academic research only, under CC BY-NC 4.0.
+**Permitted use.** The dataset is released under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which permits sharing
+and adaptation, **including for commercial purposes**, with appropriate
+attribution, a link to the license, and an indication of changes.
 
-**Prohibited use.** Do not attempt to identify, re-identify, locate, or contact any
-individual in the videos; do not use the data to train or evaluate face-recognition,
-biometric, surveillance, or person-tracking systems; do not use it commercially.
+**Responsible-use requests.** We ask users not to attempt to identify,
+re-identify, locate, or contact any individual in the videos, or use the data to
+train or evaluate face-recognition, biometric, surveillance, or person-tracking
+systems.
+
+These requests are responsible-use guidance, not additional license conditions.
+CC BY 4.0 does not grant rights to individuals' privacy or publicity; applicable
+laws and third-party rights still apply.
 
 **Removal requests.** If you appear in a video, or are a rights holder, and want a
 clip removed, contact **chuhan_li@ucsb.edu** and we will promptly remove it.
-
-By downloading the data you agree to these terms.
 
 ## Citation
 

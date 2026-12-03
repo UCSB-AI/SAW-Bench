@@ -4,32 +4,33 @@ Copyright (c) 2026 The SAW-Bench Authors
 
 This work — including the code, the question–answer annotations, and the
 egocentric videos that make up the SAW-Bench dataset — is licensed under the
-Creative Commons Attribution-NonCommercial 4.0 International License
-(CC BY-NC 4.0).
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 You are free to:
-  - Share — copy and redistribute the material in any medium or format.
-  - Adapt — remix, transform, and build upon the material.
+  - Share — copy and redistribute the material in any medium or format,
+    including for commercial purposes.
+  - Adapt — remix, transform, and build upon the material, including for
+    commercial purposes.
 
 Under the following terms:
   - Attribution — You must give appropriate credit (cite the paper below),
     provide a link to the license, and indicate if changes were made.
-  - NonCommercial — You may not use the material for commercial purposes.
 
 No additional restrictions — You may not apply legal terms or technological
 measures that legally restrict others from doing anything the license permits.
 
-Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
-Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
 
 DATA PRIVACY & RESPONSIBLE USE
 The SAW-Bench videos are real-world egocentric recordings and may contain
-incidental third parties and identifiable locations. In addition to the license
-above, you must not use the data to identify or re-identify individuals or to
-build face-recognition, biometric, surveillance, or person-tracking systems, and
-you must not use it for any commercial purpose. See the "Ethics, privacy &
-responsible use" section of the README for the full statement. To request removal
-of a clip, contact chuhan_li@ucsb.edu.
+incidental third parties and identifiable locations. We ask users not to identify
+or re-identify individuals or build face-recognition, biometric, surveillance,
+or person-tracking systems. These requests are responsible-use guidance, not
+additional license conditions. CC BY 4.0 does not grant rights to individuals'
+privacy or publicity; applicable laws and third-party rights still apply. See the
+"Ethics, privacy & responsible use" section of the README for the full statement.
+To request removal of a clip, contact chuhan_li@ucsb.edu.
 
 Please cite:
 
